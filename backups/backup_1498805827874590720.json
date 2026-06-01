@@ -1,0 +1,741 @@
+{
+    "guild_name": "SHINJUKU ✦",
+    "guild_id": 1498805827874590720,
+    "timestamp": "2026-05-10T23:08:40.368262",
+    "roles": [
+        {
+            "id": 1503135379879104626,
+            "name": "Statbot",
+            "color": 0,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 269601936,
+            "position": 1
+        },
+        {
+            "id": 1499887068627861744,
+            "name": "random",
+            "color": 0,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 1
+        },
+        {
+            "id": 1499174827620044880,
+            "name": "tt",
+            "color": 15277667,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 8,
+            "position": 2
+        },
+        {
+            "id": 1499871681832030251,
+            "name": "[+] SHINJUKU-PROTECT",
+            "color": 0,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 8,
+            "position": 3
+        },
+        {
+            "id": 1499805232983441438,
+            "name": "• Membre",
+            "color": 2067276,
+            "hoist": true,
+            "mentionable": true,
+            "permissions": 0,
+            "position": 4
+        },
+        {
+            "id": 1499805231477821671,
+            "name": "• Gamer",
+            "color": 3447003,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 5
+        },
+        {
+            "id": 1499805230055948440,
+            "name": "• Artiste",
+            "color": 15277667,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 6
+        },
+        {
+            "id": 1499805228520837232,
+            "name": "• Chill Master",
+            "color": 15158332,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 7
+        },
+        {
+            "id": 1499805227392696420,
+            "name": "• Modérateur",
+            "color": 1752220,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 8
+        },
+        {
+            "id": 1499805225840803942,
+            "name": "• Admin",
+            "color": 15844367,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 8,
+            "position": 9
+        },
+        {
+            "id": 1499191262513991684,
+            "name": "AMNESIA-BOT",
+            "color": 0,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 8,
+            "position": 10
+        },
+        {
+            "id": 1498806021412360408,
+            "name": "• VIP",
+            "color": 16023551,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 2248473465835073,
+            "position": 11
+        },
+        {
+            "id": 1499885482425975008,
+            "name": "💙 • amis",
+            "color": 3447003,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 0,
+            "position": 12
+        },
+        {
+            "id": 1499888003462729839,
+            "name": "DraftBot",
+            "color": 0,
+            "hoist": false,
+            "mentionable": false,
+            "permissions": 397250391551,
+            "position": 13
+        },
+        {
+            "id": 1499875473260281966,
+            "name": "👑 • LES KINGS DU SERV",
+            "color": 16777215,
+            "hoist": true,
+            "mentionable": true,
+            "permissions": 8,
+            "position": 14
+        },
+        {
+            "id": 1499807167665016914,
+            "name": "👑 • Fondateur",
+            "color": 15277667,
+            "hoist": true,
+            "mentionable": false,
+            "permissions": 8,
+            "position": 15
+        }
+    ],
+    "channels": [
+        {
+            "id": 1499807188259180717,
+            "name": "🔊│Sleep call",
+            "type": "voice",
+            "position": 8,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "role_1499805232983441438": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807179753132246,
+            "name": "📜│règles",
+            "type": "text",
+            "position": 1,
+            "topic": "Règles du serveur",
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1501739575280926921,
+            "name": "〘 💻",
+            "type": "category",
+            "position": 9,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1501738298350108854,
+            "name": "🔗│liens",
+            "type": "text",
+            "position": 3,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807195389231114,
+            "name": "〘 🎮",
+            "type": "category",
+            "position": 7,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499807196270034994,
+            "name": "🕹️│jeux-vidéo",
+            "type": "text",
+            "position": 14,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805227392696420": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501738611358433370,
+            "name": "😂│memes",
+            "type": "text",
+            "position": 6,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807181900484870,
+            "name": "〘 💬",
+            "type": "category",
+            "position": 3,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499807200674058352,
+            "name": "🎉│événements-à-venir",
+            "type": "text",
+            "position": 16,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499885482425975008": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807176997470259,
+            "name": "〘 📢",
+            "type": "category",
+            "position": 2,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499807198048551204,
+            "name": "📚│lecture",
+            "type": "text",
+            "position": 15,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807199076155503,
+            "name": "〘 🌍",
+            "type": "category",
+            "position": 8,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499809929723117699,
+            "name": "👑• 𝔗𝔞𝔟𝔩𝔢 𝔯𝔬𝔫𝔡𝔢",
+            "type": "voice",
+            "position": 4,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 1048576
+                },
+                "role_1499805227392696420": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807191383801996,
+            "name": "🖌️│graphisme",
+            "type": "text",
+            "position": 10,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501738977651196004,
+            "name": "🤖│commandes",
+            "type": "text",
+            "position": 9,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807184723382442,
+            "name": "🔊│Vocal 1",
+            "type": "voice",
+            "position": 5,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "role_1499805232983441438": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501739310368428124,
+            "name": "🖼️│galerie",
+            "type": "text",
+            "position": 13,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501735521494503644,
+            "name": "🔊│Vocal 2",
+            "type": "voice",
+            "position": 6,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807189886566671,
+            "name": "〘 🎨",
+            "type": "category",
+            "position": 6,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499807960422154290,
+            "name": "〘👑",
+            "type": "category",
+            "position": 1,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499808404691226655,
+            "name": "👑 • 𝔅𝔯𝔞𝔪𝔰",
+            "type": "voice",
+            "position": 0,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 1048576
+                },
+                "role_1499805227392696420": {
+                    "allow": 1049600,
+                    "deny": 0
+                },
+                "member_1485978562157871215": {
+                    "allow": 3147520,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501738885087232141,
+            "name": "〘 🤖",
+            "type": "category",
+            "position": 4,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1502507667317588018,
+            "name": "📷│média",
+            "type": "text",
+            "position": 8,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499887644887355392,
+            "name": ".",
+            "type": "category",
+            "position": 0,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1499807193518837942,
+            "name": "🎵│vos-musiques",
+            "type": "text",
+            "position": 12,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501737971504906332,
+            "name": "👑•  𝔈𝔯𝔷𝔬𝔵",
+            "type": "voice",
+            "position": 3,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1049600
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 1048576
+                },
+                "role_1499885482425975008": {
+                    "allow": 1049600,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807186271080501,
+            "name": "〘 🌌",
+            "type": "category",
+            "position": 5,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {}
+        },
+        {
+            "id": 1498808222872637575,
+            "name": "moderator-only",
+            "type": "text",
+            "position": 0,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                }
+            }
+        },
+        {
+            "id": 1502775318975348968,
+            "name": "ticket-iiarixsii",
+            "type": "text",
+            "position": 17,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "member_1392174313309732978": {
+                    "allow": 3072,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501735560329433119,
+            "name": "🔊│Vocal 3",
+            "type": "voice",
+            "position": 7,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 1048576
+                }
+            }
+        },
+        {
+            "id": 1499807181158088816,
+            "name": "📢│annonces",
+            "type": "text",
+            "position": 2,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807183213297786,
+            "name": "💬│discussions",
+            "type": "text",
+            "position": 5,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501738518357999748,
+            "name": "🎟️│partenariats",
+            "type": "text",
+            "position": 4,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 2048
+                },
+                "role_1499805227392696420": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1501738730757685278,
+            "name": "📚│débats",
+            "type": "text",
+            "position": 7,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        },
+        {
+            "id": 1499807192440635493,
+            "name": "🎨│dessin",
+            "type": "text",
+            "position": 11,
+            "topic": null,
+            "nsfw": false,
+            "slowmode_delay": 0,
+            "permissions": {
+                "role_1498805827874590720": {
+                    "allow": 0,
+                    "deny": 1024
+                },
+                "role_1499805232983441438": {
+                    "allow": 1024,
+                    "deny": 0
+                }
+            }
+        }
+    ],
+    "members": [],
+    "member_count": 16
+}
